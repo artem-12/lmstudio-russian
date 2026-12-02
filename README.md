@@ -1,5 +1,7 @@
 # Русификатор интерфейса LM Studio
 
+[![Купить за 100 ₽](https://img.shields.io/badge/%D0%9A%D1%83%D0%BF%D0%B8%D1%82%D1%8C-100%20%E2%82%BD-2ea44f?style=for-the-badge)](https://dobrofile.ru/?s=2c8508dbf)
+
 Русский язык в LM Studio там, где его нет в самом приложении: окна, системное меню, трей, подсказки и поля ввода.
 
 **Купить: [100 ₽ — скачать установщик](https://dobrofile.ru/?s=2c8508dbf)**
