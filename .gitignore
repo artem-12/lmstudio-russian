@@ -1,0 +1,14 @@
+# Этот репозиторий — описание продукта.
+# Файлы программы, словарь и исходные коды сюда не загружаются намеренно.
+*.zip
+*.exe
+*.7z
+*.rar
+payload/
+dict.json
+curated.json
+extra.json
+node_modules/
+*.log
+Thumbs.db
+desktop.ini
