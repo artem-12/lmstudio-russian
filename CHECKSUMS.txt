@@ -1,12 +1,16 @@
-Контрольные суммы поставки версии 1.0
+Контрольные суммы поставки версии 1.2
 
 SHA-256 архива (тот же файл, что выдаётся после оплаты):
-C5FEF8DA24CEC64E1FFE33785F85A3E3D91D87BF83BCA3C2DE72A8150C319876  LMStudio-RU-Setup-1.0.zip   214 459 байт (209,43 КиБ)
+00FDCBB29B24EE2518DA0C0D0E596D66A95E1460904774A69A0772E437695022  LMStudio-RU-Setup-1.2.zip   227 751 байт (222,41 КиБ)
 
 SHA-256 установщика внутри архива:
-00CC9922E2FB058F0E4A108B38E1434D39C833DE3A5E1A1FF8C41F93C9A1A9BF  LMStudio-RU-Setup.exe       733 696 байт
+68D5157F23CCB3E0DE52A499003631BF87278E0C3C17F46D5D44B25F99256E62  LMStudio-RU-Setup.exe       778 752 байт
 
 Проверка в PowerShell:
-    (Get-FileHash .\LMStudio-RU-Setup-1.0.zip -Algorithm SHA256).Hash
+    (Get-FileHash .\LMStudio-RU-Setup-1.2.zip -Algorithm SHA256).Hash
 
 Если сумма отличается или размер файла не совпадает — файл не наш, напишите в Issues.
+
+--- Предыдущая версия 1.0 (для покупателей, у которых остался тот архив) ---
+C5FEF8DA24CEC64E1FFE33785F85A3E3D91D87BF83BCA3C2DE72A8150C319876  LMStudio-RU-Setup-1.0.zip   214 459 байт (209,43 КиБ)
+00CC9922E2FB058F0E4A108B38E1434D39C833DE3A5E1A1FF8C41F93C9A1A9BF  LMStudio-RU-Setup.exe       733 696 байт
