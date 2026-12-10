@@ -91,4 +91,4 @@ LMStudio-RU-Setup.exe /app:"D:\Programs\LM Studio"
 
 Вопросы, дополнения словаря и проблемы с установкой — в Issues этого репозитория: укажите версию LM Studio и что именно осталось на английском. Покупателям отвечаем в первую очередь.
 
-[Купить за 100 ₽](https://dobrofile.ru/?s=2c8508dbf)
+[Купить за 150 ₽](https://dobrofile.ru/?s=aed9d3eab)
